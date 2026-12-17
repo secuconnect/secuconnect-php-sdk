@@ -8,7 +8,7 @@ use \ArrayAccess;
  * SmartTransactionsBasket
  *
  * @category Class
- * @description Basket items, several sub-baskets or subscription details
+ * @description Holds either regular line-items or sub-baskets or subscription details
  * @package  Secuconnect\Client
  * @author   Swagger Codegen team
  * @link     https://github.com/swagger-api/swagger-codegen
@@ -144,7 +144,7 @@ class SmartTransactionsBasket implements ArrayAccess
 
     /**
      * Sets products
-     * @param \Secuconnect\Client\Model\SmartTransactionsBasketProduct[] $products Products
+     * @param \Secuconnect\Client\Model\SmartTransactionsBasketProduct[] $products Either regular line-items or sub-baskets (for markeplaces) or subscription details. Regular line-items may also include coupons, shipping fees or stakeholder payments.
      * @return $this
      */
     public function setProducts($products)
@@ -165,7 +165,7 @@ class SmartTransactionsBasket implements ArrayAccess
 
     /**
      * Sets type
-     * @param string $type Basket type
+     * @param string $type Basket type (read-only)
      * @return $this
      */
     public function setType($type)

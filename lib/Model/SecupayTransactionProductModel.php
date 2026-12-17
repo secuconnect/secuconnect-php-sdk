@@ -399,7 +399,7 @@ class SecupayTransactionProductModel extends BaseProductModel
 
     /**
      * Sets basket
-     * @param \Secuconnect\Client\Model\SecupayBasketItem[] $basket Basket items, several sub-baskets or subscription details
+     * @param \Secuconnect\Client\Model\SecupayBasketItem[] $basket Holds either regular line-items or sub-baskets or subscription details
      * @return $this
      */
     public function setBasket($basket)

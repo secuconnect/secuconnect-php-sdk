@@ -8,6 +8,7 @@ use \ArrayAccess;
  * IframeOptionsPaymentConfig
  *
  * @category Class
+ * @description Parameters for payment integration
  * @package  Secuconnect\Client
  * @author   Swagger Codegen team
  * @link     https://github.com/swagger-api/swagger-codegen

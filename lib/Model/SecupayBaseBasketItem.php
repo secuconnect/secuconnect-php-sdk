@@ -222,7 +222,7 @@ class SecupayBaseBasketItem implements ArrayAccess
 
     /**
      * Sets item_type
-     * @param string $item_type Item type:  - `\"article\"` - `\"sub_transaction\"` - `\"stakeholder_payment\"` - `\"shipping\"` - `\"subscription\"`
+     * @param string $item_type Item type:  - `\"article\"` - `\"coupon\"` (reduces the total by it's amount; not for secucard) - `\"shipping\"` (adds to the total) - `\"sub_transaction\"` (sub-basket for one merchant of a marketplace) - `\"stakeholder_payment\"` (neutral to the total) - `\"subscription\"` (s. [integration guide](https://developer.secuconnect.com/integration/Subscriptions.html))
      * @return $this
      */
     public function setItemType($item_type)

@@ -312,7 +312,7 @@ class PaymentTransactionsProductModelSubBasket implements ArrayAccess
 
     /**
      * Sets item_type
-     * @param string $item_type Item type:  - `\"article\"` - `\"coupon\"` - `\"sub_transaction\"` - `\"stakeholder_payment\"` - `\"shipping\"` - `\"subscription\"`  _Note: \"coupon\" items have the effect of reducing the amount. They are for coupons managed by the merchant, but not for secucard._
+     * @param string $item_type Item type:  - `\"article\"` - `\"coupon\"` (reduces the total by it's amount; not for secucard) - `\"shipping\"` (adds to the total) - `\"sub_transaction\"` (sub-basket for one merchant of a marketplace; s. example requests for marketplace) - `\"stakeholder_payment\"` (neutral to the total; s. example requests for marketplace and platform) - `\"subscription\"` (s. [integration guide](https://developer.secuconnect.com/integration/Subscriptions.html) and example request for subscription)
      * @return $this
      */
     public function setItemType($item_type)

@@ -165,7 +165,7 @@ class SecupayTransactionUpdateBasketDTO implements ArrayAccess
 
     /**
      * Sets basket
-     * @param \Secuconnect\Client\Model\SecupayBasketItem[] $basket A list of items that are being purchased.
+     * @param \Secuconnect\Client\Model\SecupayBasketItem[] $basket Holds either regular line-items or sub-baskets or subscription details
      * @return $this
      */
     public function setBasket($basket)

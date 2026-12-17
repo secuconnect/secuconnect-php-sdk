@@ -237,7 +237,7 @@ class SecupayPayoutListItem implements ArrayAccess
 
     /**
      * Sets recipient
-     * @param string $recipient General Merchant ID (`MRC_...`), General Store ID (`STO_...`) or user ID
+     * @param string $recipient General Merchant ID (`MRC_...`) or General Store ID (`STO_...`)
      * @return $this
      */
     public function setRecipient($recipient)

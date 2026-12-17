@@ -1401,7 +1401,7 @@ class PaymentTransactionsProductModel extends BaseProductModel
 
     /**
      * Sets basket
-     * @param \Secuconnect\Client\Model\PaymentTransactionsProductModelBasket[] $basket Products
+     * @param \Secuconnect\Client\Model\PaymentTransactionsProductModelBasket[] $basket Holds either regular line-items or sub-baskets or subscription details
      * @return $this
      */
     public function setBasket($basket)
