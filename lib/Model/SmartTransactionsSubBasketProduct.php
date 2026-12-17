@@ -258,7 +258,7 @@ class SmartTransactionsSubBasketProduct implements ArrayAccess
 
     /**
      * Sets item_type
-     * @param string $item_type Item type:  - `\"article\"` - `\"coupon\"` - `\"stakeholder_payment\"` - `\"shipping\"`
+     * @param string $item_type Item type:  - `\"article\"` - `\"coupon\"` (reduces the total by it's amount; not for secucard) - `\"shipping\"` (adds to the total) - `\"stakeholder_payment\"` (neutral to the total; s. example requests for marketplace and platform)
      * @return $this
      */
     public function setItemType($item_type)

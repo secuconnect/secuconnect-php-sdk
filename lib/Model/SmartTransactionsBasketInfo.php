@@ -8,7 +8,7 @@ use \ArrayAccess;
  * SmartTransactionsBasketInfo
  *
  * @category Class
- * @description Basket information
+ * @description Basket totals
  * @package  Secuconnect\Client
  * @author   Swagger Codegen team
  * @link     https://github.com/swagger-api/swagger-codegen

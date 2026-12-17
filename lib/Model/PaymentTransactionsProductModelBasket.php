@@ -132,7 +132,7 @@ class PaymentTransactionsProductModelBasket extends PaymentTransactionsProductMo
 
     /**
      * Sets sub_basket
-     * @param \Secuconnect\Client\Model\PaymentTransactionsProductModelSubBasket[] $sub_basket Products
+     * @param \Secuconnect\Client\Model\PaymentTransactionsProductModelSubBasket[] $sub_basket Sub-basket for one merchant of a marketplace. Holds regular line-items including coupons, shipping fees, or stakeholder payments.
      * @return $this
      */
     public function setSubBasket($sub_basket)

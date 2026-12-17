@@ -339,7 +339,7 @@ class IframeOptions implements ArrayAccess
 
     /**
      * Sets is_basket_shown
-     * @param bool $is_basket_shown Is Basket Shown
+     * @param bool $is_basket_shown Whether basket shall be shown, or just the amount
      * @return $this
      */
     public function setIsBasketShown($is_basket_shown)
@@ -360,7 +360,7 @@ class IframeOptions implements ArrayAccess
 
     /**
      * Sets language_formality
-     * @param string $language_formality language_formality
+     * @param string $language_formality Style of language, formal or informal
      * @return $this
      */
     public function setLanguageFormality($language_formality)

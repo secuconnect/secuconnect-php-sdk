@@ -8,7 +8,7 @@ use \ArrayAccess;
  * GooglepayPaymentConfig
  *
  * @category Class
- * @description GooglepayPaymentConfig
+ * @description Parameters for Google Pay™  We will provide you with the required values during the onboarding process. You can also manage this on your website without calling this endpoint.
  * @package  Secuconnect\Client
  * @author   Swagger Codegen team
  * @link     https://github.com/swagger-api/swagger-codegen
@@ -186,7 +186,7 @@ class GooglepayPaymentConfig implements ArrayAccess
 
     /**
      * Sets api_version
-     * @param int $api_version api_version
+     * @param int $api_version Google Pay API version we expect (major version)
      * @return $this
      */
     public function setApiVersion($api_version)
@@ -207,7 +207,7 @@ class GooglepayPaymentConfig implements ArrayAccess
 
     /**
      * Sets api_version_minor
-     * @param int $api_version_minor api_version_minor
+     * @param int $api_version_minor Google Pay API version we expect (minor version)
      * @return $this
      */
     public function setApiVersionMinor($api_version_minor)
@@ -228,7 +228,7 @@ class GooglepayPaymentConfig implements ArrayAccess
 
     /**
      * Sets type
-     * @param string $type type
+     * @param string $type Always `\"CARD\"`
      * @return $this
      */
     public function setType($type)
@@ -249,7 +249,7 @@ class GooglepayPaymentConfig implements ArrayAccess
 
     /**
      * Sets allowed_auth_methods
-     * @param string[] $allowed_auth_methods allowed_auth_methods
+     * @param string[] $allowed_auth_methods Either only `\"CRYPTOGRAM_3DS\"`, or both `\"PAN_ONLY\"` and `\"CRYPTOGRAM_3DS\"`  If you cannot process the 3DS flow, you must not pass on `\"PAN_ONLY\"` to Google Pay™.
      * @return $this
      */
     public function setAllowedAuthMethods($allowed_auth_methods)
@@ -270,7 +270,7 @@ class GooglepayPaymentConfig implements ArrayAccess
 
     /**
      * Sets allowed_card_networks
-     * @param string[] $allowed_card_networks allowed_card_networks
+     * @param string[] $allowed_card_networks Supported card networks:  - `\"MASTERCARD\"` - `\"VISA\"`
      * @return $this
      */
     public function setAllowedCardNetworks($allowed_card_networks)
@@ -291,7 +291,7 @@ class GooglepayPaymentConfig implements ArrayAccess
 
     /**
      * Sets gateway
-     * @param string $gateway gateway
+     * @param string $gateway Gateway idenifier:  - `\"credorax\"` - `\"secupay\"`
      * @return $this
      */
     public function setGateway($gateway)
@@ -312,7 +312,7 @@ class GooglepayPaymentConfig implements ArrayAccess
 
     /**
      * Sets gateway_merchant_id
-     * @param string $gateway_merchant_id gateway_merchant_id
+     * @param string $gateway_merchant_id For new contracts with `\"gateway\": \"secupay\"` the contract ID (GCR_...)
      * @return $this
      */
     public function setGatewayMerchantId($gateway_merchant_id)
@@ -333,7 +333,7 @@ class GooglepayPaymentConfig implements ArrayAccess
 
     /**
      * Sets merchant_id
-     * @param string $merchant_id merchant_id
+     * @param string $merchant_id For new contracts with `\"gateway\": \"secupay\"` you must apply for your own merchant ID at [https://developers.google.com/pay/api/web/guides/test-and-deploy/request-prod-access]. The merchant ID to be passed to the Google Pay API.
      * @return $this
      */
     public function setMerchantId($merchant_id)
@@ -354,7 +354,7 @@ class GooglepayPaymentConfig implements ArrayAccess
 
     /**
      * Sets merchant_name
-     * @param string $merchant_name merchant_name
+     * @param string $merchant_name Merchant name from contract e. g. \"Musterfirma GmbH\". Optional field in Google Pay API.
      * @return $this
      */
     public function setMerchantName($merchant_name)
